@@ -1,4 +1,7 @@
 date,count,uniques
+  "documentation_url": "https://docs.github.com/rest",
+  "message": "Bad credentials",
+  "status": "401"
 2026-11-06,0,0
 2026-11-07,0,0
 2026-11-08,0,0
@@ -42,3 +45,5 @@ date,count,uniques
 2026-12-16,3,3
 2026-12-17,19,12
 2026-12-18,11,6
+{
+}
